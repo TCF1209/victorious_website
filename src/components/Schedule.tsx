@@ -128,12 +128,13 @@ export default function Schedule({ language }: ScheduleProps) {
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
           onClick={() => setZoomedPhoto(null)}
         >
-          <div className="relative h-[70vh] w-[70vh] max-h-[80vw] max-w-[80vw]">
+          <div className="relative h-[85vh] w-[92vw]">
             <Image
               src={zoomedPhoto}
               alt="Location photo"
               fill
-              className="rounded-2xl object-cover"
+              sizes="92vw"
+              className="object-contain"
             />
           </div>
         </div>,
