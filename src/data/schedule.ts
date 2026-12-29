@@ -14,7 +14,6 @@ export const trainingLocations: TrainingLocation[] = [
       {
         day: { en: 'Saturday', zh: '星期六', ms: 'Sabtu' },
         time: '10:00 AM - 12:00 PM',
-        isNew: true,
       },
       {
         day: { en: 'Saturday', zh: '星期六', ms: 'Sabtu' },
@@ -23,6 +22,7 @@ export const trainingLocations: TrainingLocation[] = [
       {
         day: { en: 'Sunday', zh: '星期日', ms: 'Ahad' },
         time: '9:00 AM - 11:00 AM',
+        isNew: true,
       },
       {
         day: { en: 'Sunday', zh: '星期日', ms: 'Ahad' },
