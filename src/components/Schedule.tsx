@@ -45,7 +45,7 @@ export default function Schedule({ language }: ScheduleProps) {
                     className="object-cover transition-transform hover:scale-105"
                   />
                 </button>
-                <div className="p-6">
+                <div className="p-6 md:p-5">
                   <div className="flex items-center gap-2 text-lg font-bold text-black">
                     <MapPin size={20} className="shrink-0 text-gold" />
                     {location.name}
@@ -54,13 +54,15 @@ export default function Schedule({ language }: ScheduleProps) {
                     {location.sessions.map((session, idx) => (
                       <div key={idx} className="flex items-center gap-2 text-dark-gray">
                         <Clock size={16} className="shrink-0 text-gold" />
-                        <span className="font-medium">{session.day[language]}</span>
-                        <span className="text-sm">{session.time}</span>
-                        {session.isNew && (
-                          <span className="rounded-full bg-gold px-2 py-0.5 text-xs font-bold text-white">
-                            NEW
-                          </span>
-                        )}
+                        <div className="flex flex-wrap items-center gap-x-1.5">
+                          <span className="font-medium">{session.day[language]}</span>
+                          <span className="whitespace-nowrap text-sm">{session.time}</span>
+                          {session.isNew && (
+                            <span className="rounded-full bg-gold px-2 py-0.5 text-xs font-bold text-white">
+                              NEW
+                            </span>
+                          )}
+                        </div>
                       </div>
                     ))}
                   </div>
