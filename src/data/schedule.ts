@@ -5,7 +5,7 @@ export const trainingLocations: TrainingLocation[] = [
   {
     id: 'loc-1',
     name: 'Smash2u Sports Hub, Giant, Bukit Tinggi',
-    image: '/images/location/giant_bukit_tinggi.jpg',
+    image: '/images/location/giant_bukit_tinggi_group.jpg',
     sessions: [
       {
         day: { en: 'Thursday', zh: '星期四', ms: 'Khamis' },
